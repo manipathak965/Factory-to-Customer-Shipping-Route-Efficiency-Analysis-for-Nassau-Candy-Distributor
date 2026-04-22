@@ -1,0 +1,2 @@
+# Factory-to-Customer-Shipping-Route-Efficiency-Analysis-for-Nassau-Candy-Distributor
+This project optimizes Nassau Candy’s logistics by mapping routes from five factories to national customers. By analyzing lead times and regional bottlenecks, it transforms raw data into a Streamlit dashboard. The goal is to reduce delays, compare ship modes, and move from reactive shipping to a proactive, data-driven supply chain.
